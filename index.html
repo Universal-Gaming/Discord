@@ -37,7 +37,7 @@ header{padding-top:22px;font:800 15px Unbounded,system-ui,sans-serif;display:fle
 h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.15}
 .hero{min-height:78svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding-bottom:6svh;text-shadow:0 0 14px var(--bg),0 0 30px var(--bg);touch-action:pan-y}
 h1{font-size:clamp(2.15rem,7.5vw,5rem);max-width:15ch;overflow-wrap:break-word}
-.hero p{max-width:55ch;margin:18px 0 24px}.community-info{padding-bottom:32px}.community-info p{max-width:72ch;color:var(--mute);margin:10px 0 14px}.community-info a,.card-site{color:#d0b2ff;text-underline-offset:3px}.card-site{font-size:.85rem;margin:0 0 14px;font-weight:700}.community-info .link-row,footer .link-row{display:flex;flex-wrap:wrap;gap:10px 20px}.link-row a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}@media(max-width:420px){.hero{min-height:70svh;padding-bottom:28px}.hero h1{max-width:100%}.hero p{font-size:15px}.card-site{min-height:32px;display:inline-flex;align-items:center}}
+.hero p{max-width:55ch;margin:18px 0 24px}.community-info{padding-bottom:32px}.community-info p,.community-info ol{max-width:72ch;color:var(--mute);margin:10px 0 14px}.community-info ol{padding-left:24px}.community-info li{margin:8px 0}.community-info a,.card-site{color:#d0b2ff;text-underline-offset:3px}.card-site{font-size:.85rem;margin:0 0 14px;font-weight:700}.community-info .link-row,footer .link-row{display:flex;flex-wrap:wrap;gap:10px 20px}.link-row a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}@media(max-width:420px){.hero{min-height:70svh;padding-bottom:28px}.hero h1{max-width:100%}.hero p{font-size:15px}.card-site{min-height:32px;display:inline-flex;align-items:center}}
 .cta{background:var(--c);color:var(--bg);font-weight:700;padding:14px 28px;border-radius:10px;text-decoration:none;text-shadow:none}
 h2{font-size:clamp(1.5rem,4vw,2.3rem);margin:40px 0 18px}
 nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
@@ -69,7 +69,7 @@ details p{color:var(--mute);margin-top:10px;max-width:70ch}
 </head>
 <body>
 <canvas id="t" aria-hidden="true"></canvas>
-<header><a class="header-brand" href="https://www.universalgaming.us/">UGN Studios</a><div class="visitor-counter" aria-label="Total page visits" title="Total page visits since counter installation (not unique visitors)"><span>Visitors:</span><span id="visitor-fallback">—</span><img id="visitor-badge" alt="Total visits" referrerpolicy="no-referrer" hidden></div></header>
+<header><a class="header-brand" href="https://www.universalgaming.us/">UGN Studios</a><div class="visitor-counter" aria-label="Total page visits" title="Total page visits since January 1, 2027 (not unique visitors)"><span>Visitors:</span><span id="visitor-total" aria-live="polite">…</span></div></header>
 <main>
 <section class="hero">
 <h1>Join UGN Discord communities</h1>
@@ -133,6 +133,17 @@ details p{color:var(--mute);margin-top:10px;max-width:70ch}
 <p>UGN Studios is where our game development community follows projects, while Fractured Bedrock Network Connection (FBNC) connects independent Bedrock communities. Use the official invite cards above to choose the server that fits your interests.</p>
 <div class="link-row"><a href="https://www.universalgaming.us/">Universal Gaming Network</a><a href="https://studios.universalgaming.us/">UGN Studios games and apps</a><a href="https://projects.universalgaming.us/">UGN projects and social links</a><a href="https://joinfbnc.com/">FBNC Bedrock network</a></div>
 </section>
+<section class="community-info" aria-labelledby="joining-guide">
+<h2 id="joining-guide">How to join the UGN and FBNC Discord communities</h2>
+<p>Not sure where to start? Choose the community based on what you want to do, then use the matching official invite above. You can join more than one community with the same Discord account.</p>
+<ol>
+<li><strong>Choose your community:</strong> Universal Gaming Network for Minecraft crossplay, UGN Studios for games and development, Project: Extinction for development updates, UGN Development for technical discussion, or FBNC for Bedrock partner servers.</li>
+<li><strong>Open the invite:</strong> Select Join server on its card. Discord will ask you to sign in if needed and confirm that you want to join.</li>
+<li><strong>Get started:</strong> Read the community rules and welcome information, then look for the relevant help or discussion channels. If you need Minecraft connection assistance, ask in UGN or FBNC as appropriate.</li>
+</ol>
+<p>For Java and Bedrock players, Universal SMP uses <strong>play.universalgaming.us</strong>. FBNC's independent partner network can help Bedrock players discover additional communities. Read more about <a href="https://joinfbnc.com/">FBNC</a> and browse <a href="https://projects.universalgaming.us/">UGN projects</a> before choosing.</p>
+<p><a href="#join">Find your official Discord invite</a></p>
+</section>
 <section class="faq">
 <h2>UGN and FBNC Discord community questions</h2>
 <details open><summary><h3>Which UGN Discord server should I join?</h3></summary><p>Start with Universal Gaming Network if you want to play Minecraft. Choose UGN Studios for our games and apps, Project: Extinction for the zombie survival game, UGN Development for network development, or FBNC for independent Bedrock servers.</p></details>
@@ -145,7 +156,7 @@ details p{color:var(--mute);margin-top:10px;max-width:70ch}
 <details open><summary><h3>Is it free to join the Discord servers?</h3></summary><p>Yes. Joining a Discord server is free. You only need a Discord account.</p></details>
 </section>
 </main>
-<footer>© 2027 Universal Gaming Network &amp; UGN Studios. <p class="counter-note">Click totals count invite-button activations, not confirmed joins. Public aggregate counts are provided by <a href="https://v2.jasoncameron.dev/abacus/" rel="noopener" target="_blank">Abacus</a>; Google Analytics is optional.</p> <div class="link-row"><a href="https://www.universalgaming.us/">Official UGN website</a><a href="https://studios.universalgaming.us/">UGN Studios</a><a href="https://projects.universalgaming.us/">UGN Links</a><a href="https://joinfbnc.com/">FBNC</a></div></footer>
+<footer>© 2027 Universal Gaming Network &amp; UGN Studios. <p class="counter-note">Visitors count page loads since January 1, 2027; invite clicks are counted independently and are not confirmed Discord joins. Public aggregate counts are provided by <a href="https://v2.jasoncameron.dev/abacus/" rel="noopener" target="_blank">Abacus</a>; Google Analytics is optional.</p> <div class="link-row"><a href="https://www.universalgaming.us/">Official UGN website</a><a href="https://studios.universalgaming.us/">UGN Studios</a><a href="https://projects.universalgaming.us/">UGN Links</a><a href="https://joinfbnc.com/">FBNC</a></div></footer>
 <script>
 const cv=document.getElementById('t'),g=cv.getContext('2d');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -187,12 +198,43 @@ el.textContent=[j.approximate_presence_count+' online',j.approximate_member_coun
 el.classList.add('live')}catch{}
 }
 counts();setInterval(()=>document.hidden||counts(),300000);
-(function(){
-  if (!(location.hostname==='discord.universalgaming.us'||(location.hostname==='universal-gaming.github.io'&&location.pathname.startsWith('/Discord/')))) return;
-  const badge=document.getElementById('visitor-badge'),fallback=document.getElementById('visitor-fallback');
-  badge.onload=()=>{badge.hidden=false;fallback.hidden=true};
-  badge.onerror=()=>{badge.hidden=true;fallback.hidden=false};
-  badge.src='https://hits.sh/universal-gaming.github.io/Discord.svg?view=total&style=flat-square&label=Total&color=493580&labelColor=10162a';
+/* Independent public page-visit counter. Never records invite clicks. */
+(() => {
+  'use strict';
+  if (location.protocol !== 'https:' || location.hostname !== 'discord.universalgaming.us') return;
+  const label = document.getElementById('visitor-total');
+  const container = label.closest('.visitor-counter');
+  const base = 'https://abacus.jasoncameron.dev';
+  const namespace = 'discord.universalgaming.us-visits-v1';
+  const key = 'page-views';
+  const endpoint = verb => base + '/' + verb + '/' + encodeURIComponent(namespace) + '/' + encodeURIComponent(key);
+  async function request(verb) {
+    const response = await fetch(endpoint(verb), {
+      method:'GET', mode:'cors', credentials:'omit', referrerPolicy:'no-referrer',
+      cache:'no-store', keepalive:verb==='hit',
+      ...(verb==='get'?{signal:AbortSignal.timeout(8000)}:{})
+    });
+    const data = await response.json();
+    if (verb==='get' && response.status===404 && data.error==='Key not found') return 0;
+    if (!response.ok || !Number.isSafeInteger(data.value) || data.value<0) throw Error('Visitor counter unavailable');
+    return data.value;
+  }
+  function show(n) {
+    label.textContent=n.toLocaleString();
+    container.dataset.status='ready';
+    container.title='Total page visits since January 1, 2027 (not unique visitors)';
+  }
+  // Exactly one write per page load. Never retry a write that might have succeeded.
+  request('hit').then(show).catch(async () => {
+    try {
+      show(await request('get'));
+      container.title='Last recorded total; this page visit could not be confirmed';
+    } catch (_) {
+      label.textContent='—';
+      container.dataset.status='unavailable';
+      container.title='Visitor counter temporarily unavailable';
+    }
+  });
 })();
 </script>
 <script>
